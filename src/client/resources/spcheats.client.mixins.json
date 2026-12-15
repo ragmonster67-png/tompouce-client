@@ -1,0 +1,11 @@
+{
+	"required": false,
+	"package": "com.spcheats.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"EntityMixin"
+	],
+	"injectors": {
+		"defaultRequire": 0
+	}
+}

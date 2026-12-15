@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "spcheats",
+	"version": "${version}",
+	"name": "SP Cheat Client",
+	"description": "Client-side cheat menu for singleplayer: ESP, Tracers, NoFall, Flight and more. Automatically disabled on multiplayer servers.",
+	"authors": [
+		"You"
+	],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.spcheats.SpCheatsClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "spcheats.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
